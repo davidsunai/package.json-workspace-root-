@@ -1,0 +1,14 @@
+{
+  "name": "dlight-ai",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "eslint . --ext .ts,.tsx",
+    "test": "jest"
+  }
+}
